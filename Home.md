@@ -9,7 +9,11 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
 
 ![](https://raw.githubusercontent.com/denissys/ifood-backend-connection-test/master/doc/assets/bigpicture-realtime-state-events.png)
 
-### Componentes
+### MQTT Pub/Sub layers
+
+![](https://github.com/denissys/ifood-backend-connection-test/blob/master/doc/assets/components-mqtt-architecture.png?raw=true)
+
+## Componentes
 
 * **V1**
   * **Client Emulator**
