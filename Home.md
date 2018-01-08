@@ -45,7 +45,7 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
 ### Principais desafios e coisas boas :)
 
 * (-) Trabalhar part-time com um tempo bem limitado
-* (+) Aprender novas tecnologias como o MQTT
-* (+) Pensar em arquiteturas leves que trafeguem poucos dados
-* (+) Explorar recursos do Redis como o INCR e SCAN
+* (+) Aprender novas tecnologias como o MQTT e conceitos de Pub/Sub
+* (+) Pensar em arquiteturas robustas que trafeguem muitos dados de forma rápida e segura
+* (+) Explorar novos recursos do Redis como o INCR e SCAN para otimizar a quantidade de operações e dados, além de aprender o conceito de channel do Redis
 * (+) Desenvolver uma API utilizando o conceito de API First utilizando NodeJS + Swagger Express
