@@ -23,9 +23,9 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
 
 ### Conclusão
 
-O foco desse projeto foi criar uma solução que possa atender uma grande volumetria de clients fornecendo dados de Keep-Alive em tempo real de maneira simples e leve. No caso de dispositivos mobile / IoT, foi pensado em algo que consuma pouca banda de dados e pouca bateria, além de uma solução segura e que possa garantir a qualidade do serviço.
+O foco desse projeto foi criar uma solução que possa atender uma grandes volumetrias de clients fornecendo dados de Keep-Alive em tempo real de maneira simples e leve. No caso de dispositivos mobile / IoT, foi pensado em algo que consuma pouca banda de dados e pouca bateria, além de uma solução segura e que possa garantir a qualidade do serviço.
 
-A arquitetura escolhido foi a de microservices e Pub/Sub, além de banco de dados In-Memory e NoSQL, para que a solução seja escalável em uma solução de Infraestrutura em Cloud. Todos os microservices podem ser conteinerizados e ter um processo de CI/CD simples que não gere indisponibilidade dos dispositivos ou que gerem perda de dados durante o processo deploy.
+A arquitetura escolhida foi a de microservices + Pattern Pub/Sub, além de banco de dados In-Memory, NoSQL e um protocolo de mensageria leve. Também foi pensando em uma arquitetura que seja escalável em uma solução de Cloud, onde todos os microservices podem ser conteinerizados e ter um processo de CI/CD simples, que não gerem indisponibilidade dos dispositivos, não gerem perda de dados durante o processo deploy.
 
 ### Planejamento/Pendências
 
@@ -39,3 +39,13 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
     * _Implementar o conceito de Pub/Sub Channel do Redis_
   * **Schedule API**
     * _Implementar regras de validação de negócio mais fortes_
+  * Criar todos os scripts para a simulação (em andamento)
+  * Criar uma simulação com +100k de clients
+
+### Principais desafios e coisas boas :)
+
+* (-) Trabalhar part-time com um tempo bem limitado
+* (+) Aprender novas tecnologias como o MQTT
+* (+) Pensar em arquiteturas leves que trafeguem poucos dados
+* (+) Explorar recursos do Redis como o INCR e SCAN
+* (+) Desenvolver uma API utilizando o conceito de API First utilizando NodeJS + Swagger Express
