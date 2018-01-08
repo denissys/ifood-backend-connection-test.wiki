@@ -49,3 +49,4 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
 * (+) Pensar em arquiteturas robustas que trafeguem muitos dados de forma rápida e segura
 * (+) Explorar novos recursos do Redis como o INCR e SCAN para otimizar a quantidade de operações e dados, além de aprender o conceito de channel do Redis
 * (+) Desenvolver uma API utilizando o conceito de API First utilizando NodeJS + Swagger Express
+* (+) Utilizar a feature de submodule do Git para organizar projetos de repositórios independentes em um repositório principal (agrupador)
