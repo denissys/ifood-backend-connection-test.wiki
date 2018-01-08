@@ -23,7 +23,7 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
   * **Client Metrics Manager**
     * _Microservice responsável por consolidar os dados de Keep-Alive dos clients gerando métricas, como disponibilidade dos clients, qualidade do tempo de conexão, gerar score dos sellers, etc_
   * **Schedule API**
-    * _Rest API (microservice) responsável pela geração e consulta de eventos de agendamento dos sellers, onde eles podem programar períodos onde estarão offline de forma programada_
+    * _Rest API (microservice) responsável pela geração e consulta de eventos de agendamento dos sellers, onde eles podem programar períodos onde estarão offline com base em status específicos_
 
 ### Conclusão
 
