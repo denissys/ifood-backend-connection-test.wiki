@@ -33,7 +33,7 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
 
 * **V1**
   * **Client State Manager**
-    * _Gravar lista de timestamp de cada minuto do client_
+    * _Gravar lista de timestamp de cada minuto do client utilizando REDIS HMSET_
   * **Client Metrics Manager**
     * _Persistir métricas no Banco de Dados ou por uma API (V2)_
     * _Implementar o conceito de Pub/Sub Channel do Redis_
