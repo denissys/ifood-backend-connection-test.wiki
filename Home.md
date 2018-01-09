@@ -24,7 +24,7 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
       * ![](https://www.elementous.com/wp-content/uploads/2015/06/elementous-wordpress-rating-manager.png)
   * Exemplo de dado gerado:
 ```bash
-% Available Online (clientId: 14, date: 20180108 at 02:00) = 61.66666666666667%
+% Available Online (clientId: 14, date: 20180108 at 02:00) = 62%
 { 
   'maxHitsPerHour': 60,
   'clientHitsPerHour': '37',
