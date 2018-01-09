@@ -22,7 +22,7 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
     * Health checks de porcentagem de clients OK e NOK
     * Gerar score rating no **Commercial Dashboard (V2)** e **Seller Metrics API (V2)** 
       * ![](https://www.elementous.com/wp-content/uploads/2015/06/elementous-wordpress-rating-manager.png)
-  * Exemplo de dado gerado:
+  * Exemplo de informação gerada:
 ```bash
 % Available Online (clientId: 14, date: 20180108 at 02:00) = 62%
 { 
