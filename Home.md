@@ -13,6 +13,27 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
 
 ![](https://github.com/denissys/ifood-backend-connection-test/blob/master/doc/assets/components-mqtt-architecture.png?raw=true)
 
+### Client Metrics Manager
+
+* Métricas de disponibilidade (Por hora)
+  * Nessa primeira versão foi possível calcular a disponibilidade (Online/Offline)
+  * Com os dados gerados no Redis também permite criar consultas para obter o status em tempo real, como:
+    * Lista de clients offline nos últimos X minutos
+    * Health checks de porcentagem de clients OK e NOK
+    * Gerar score rating no **Commercial Dashboard (V2)** e **Seller Metrics API (V2)** 
+      * ![](https://www.elementous.com/wp-content/uploads/2015/06/elementous-wordpress-rating-manager.png)
+  * Exemplo de dado gerado:
+```bash
+% Available Online (clientId: 14, date: 20180108 at 02:00) = 61.66666666666667%
+{ 
+  'maxHitsPerHour': 60,
+  'clientHitsPerHour': '37',
+  'percentOnlinePerHour': 62,
+  'onlineTimeInMin': 37,
+  'offlineTimeInMin': 23
+}
+```
+
 ## Componentes
 
 * **V1**
