@@ -69,7 +69,7 @@ _Gerando poucos bytes para cada registro, onde +100k de clients X 24 horas gerar
 
 O foco desse projeto foi criar uma solução que possa atender a grande volumetria de clients fornecendo dados de Keep-Alive em tempo real de maneira simples e leve. No caso de dispositivos mobile / IoT, foi pensado em algo que consuma pouca banda de dados e pouca bateria, além de uma solução segura e que possa garantir a qualidade do serviço.
 
-A arquitetura escolhida foi a de microservices + Pattern Pub/Sub, além de banco de dados In-Memory, NoSQL e um protocolo de mensageria leve. Também foi pensando em uma arquitetura que seja escalável em uma solução de Cloud, onde todos os microservices podem ser conteinerizados e ter um processo de CI/CD simples, que não gerem indisponibilidade dos dispositivos, não gerem perda de dados durante o processo deploy.
+A arquitetura escolhida foi a de microservices + Pattern Pub/Sub, além de banco de dados In-Memory, NoSQL e um protocolo de mensageria leve. Também foi pensando em uma arquitetura que seja escalável em uma solução de Cloud, onde todos os microservices podem ser conteinerizados e ter um processo de CI/CD simples, que não gerem indisponibilidade dos dispositivos, não gerem perda de dados durante o processo de deploy.
 
 ### Planejamento/Pendências
 
