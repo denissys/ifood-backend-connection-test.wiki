@@ -76,3 +76,4 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
 * (+) Explorar novos recursos do Redis como o INCR e SCAN para minimizar a quantidade de operações e dados, além de aprender o conceito de channel do Redis
 * (+) Desenvolver uma API utilizando o conceito de API First utilizando NodeJS + Swagger Express
 * (+) Utilizar a feature de submodule do Git para organizar projetos de repositórios independentes em um repositório principal (agrupador)
+* (+) Colocar o Node em prática, estudar ES6 como os recursos de _**async functions**_, _**function callback**_ e _**Promise**_
