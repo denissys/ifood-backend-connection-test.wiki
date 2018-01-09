@@ -1,7 +1,7 @@
 # Realtime State Events
 
 ## Objetivo
-A solução de **realtime state events** tem como objetivo capturar a disponibilidade de aplicações e dispositivos, (podendo ser um Mobile App, sensores de IoT, aplicações em geral), transformando em métricas que auxiliem a identificar problemas e classificar os sellers.
+A solução de **realtime state events** tem como objetivo capturar a disponibilidade de aplicações e dispositivos _(podendo ser um Mobile App, sensores de IoT, aplicações em geral)_, transformando esses dados em métricas que auxiliem a identificar problemas em tempo real, como também a classificar os sellers.
 
 ## Arquitetura
 
