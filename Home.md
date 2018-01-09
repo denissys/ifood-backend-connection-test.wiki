@@ -92,7 +92,7 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
 * (-) Trabalhar part-time com um tempo bem limitado
 * (+) Aprender novas tecnologias como o MQTT e colocar em prática conceitos de Pub/Sub
 * (+) Pensar em arquiteturas robustas que trafeguem muitos dados de forma rápida e segura
-* (+) Explorar novos recursos do Redis como o INCR e SCAN para minimizar a quantidade de operações e dados, além de aprender o conceito de channel do Redis
+* (+) Explorar novos recursos do Redis como o HINCRBY e SCAN para minimizar a quantidade de operações e dados, além de aprender o conceito de channel do Redis
 * (+) Desenvolver uma API utilizando o conceito de API First utilizando NodeJS + Swagger Express
 * (+) Utilizar a feature de submodule do Git para organizar projetos de repositórios independentes em um repositório principal (agrupador)
 * (+) Colocar o Node em prática, estudar ES6 explroando os recursos de _**async functions**_, _**function callback**_ e _**Promise**_
