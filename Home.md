@@ -20,7 +20,7 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
   * Com os dados gerados no Redis também permite criar consultas para obter o status em tempo real, como:
     * Lista de clients offline nos últimos X minutos (existe um hash [lastHitTS] que armazena o ultimo update de Keep-Alive)
     * Health checks de porcentagem de clients OK e NOK nos últimos X minutos
-    * Gerar score rating no **Commercial Dashboard (V2)** e **Seller Metrics API (V2)** 
+    * Gerar score rating no **Commercial Dashboard (V2)** e **Seller Metrics API (V2)**, tanto de dados históricos quanto em tempo real
       * ![](https://www.elementous.com/wp-content/uploads/2015/06/elementous-wordpress-rating-manager.png)
   * Exemplo de informação gerada:
 ```bash
