@@ -46,6 +46,25 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
   * **Schedule API**
     * _Rest API (microservice) responsável pela geração e consulta de eventos de agendamento dos sellers, onde eles podem programar períodos onde estarão offline com base em status específicos_
 
+## Estrutura de dados
+
+A ideia de usar uma base de dados do tipo key-value store (Redis) foi para resolver alguns problemas:
+
+1. Alta performance para gravação/leitura de dados, armazenando os dados em memória (possibilidade de persistência física [**snapshotting**] ou escalar na horizontal)
+2. Para o nosso case de Keep-Alive, com o Redis foi necessário um único comando como o HINCRBY para realizar INSERT/UPDATE do valor de uma chave de forma incremental, criando um contador de HITs a cada vez que um sinal de Keep-Alive é recebido. Em um banco de dados relacional, teríamos diversas operações como SELECT, INSERT, UPDATE, com o uso de Sequences/PKs, com um problema comum de concorrência que gera locks e baixa performance
+3. Outro aspecto importante é a volumetria, a chave foi estruturada de forma que não gere uma quantidade gigantescas de dados por client, assim como o valor armazenado não duplica dados para que sejam consolidados futuramente. Exemplo:
+```bash
+     cli_type  |id |date    |hour
+     ----------+---+--------+----
+key: app_seller-101-20180108-01
+
+value: 'hit' 40
+value: 'lastHitTS' 1515461801912
+```
+_Gerando poucos bytes para cada registro, onde +100k de clients X 24 horas gerariam alguns poucos megabytes por dia_
+
+4. Explorar o recurso de TTL expire para ter o expurgo de dados de forma automática, sem a necessidade de criar rotinas de limpeza do banco de dados
+
 ### Conclusão
 
 O foco desse projeto foi criar uma solução que possa atender a grande volumetria de clients fornecendo dados de Keep-Alive em tempo real de maneira simples e leve. No caso de dispositivos mobile / IoT, foi pensado em algo que consuma pouca banda de dados e pouca bateria, além de uma solução segura e que possa garantir a qualidade do serviço.
