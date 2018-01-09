@@ -64,6 +64,7 @@ value: 'lastHitTS' 1515461801912
 _Gerando poucos bytes para cada registro, onde +100k de clients X 24 horas gerariam alguns poucos megabytes por dia_
 
 4. Explorar o recurso de TTL expire para ter o expurgo de dados de forma automática, sem a necessidade de criar rotinas de expurgo de dados
+5. Utilizar o comando SCAN do Redis com o uso de CURSOR e MATCH para trabalhar com listas de forma paginada, sem a necessidade de desenvolver um algoritmo de paginação e realizar consultas de COUNT
 
 ### Conclusão
 
