@@ -63,7 +63,7 @@ value: 'lastHitTS' 1515461801912
 ```
 _Gerando poucos bytes para cada registro, onde +100k de clients X 24 horas gerariam alguns poucos megabytes por dia_
 
-4. Explorar o recurso de TTL expire para ter o expurgo de dados de forma automática, sem a necessidade de criar rotinas de limpeza do banco de dados
+4. Explorar o recurso de TTL expire para ter o expurgo de dados de forma automática, sem a necessidade de criar rotinas de expurgo de dados
 
 ### Conclusão
 
