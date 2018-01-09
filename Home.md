@@ -66,6 +66,7 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
     * _Implementar regras de validação de negócio mais fortes_
   * Criar todos os scripts para a simulação (em andamento)
   * Criar uma simulação com +100k de clients
+  * Organizar as configurações de conexão do Redis e Mongo no Projetos, assim como variáveis de ENV
 
 ### Principais desafios e coisas boas :)
 
