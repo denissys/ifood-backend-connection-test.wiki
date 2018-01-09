@@ -52,7 +52,7 @@ A ideia de usar uma base de dados do tipo key-value store (Redis) foi para resol
 
 1. Alta performance para gravação/leitura de dados, armazenando os dados em memória (possibilidade de persistência física [**snapshotting**] ou escalar na horizontal)
 2. Para o nosso case de Keep-Alive, com o Redis foi necessário um único comando como o HINCRBY para realizar INSERT/UPDATE do valor de uma chave de forma incremental, criando um contador de HITs a cada vez que um sinal de Keep-Alive é recebido. Em um banco de dados relacional, teríamos diversas operações como SELECT, INSERT, UPDATE, com o uso de Sequences/PKs, com um problema comum de concorrência que gera locks e baixa performance
-3. Outro aspecto importante é a volumetria, a chave foi estruturada de forma que não gere uma quantidade gigantesca de dados por client, assim como o valor armazenado não criam dados de forma linear para que sejam consolidados futuramente. Veja a nossa estrutura de key/value:
+3. Outro aspecto importante é a volumetria, a chave foi estruturada de forma que não gere uma quantidade gigantesca de dados por client, assim como o valor armazenado não cria uma estrutura de dados de forma linear para que seja consolidado futuramente. Veja a nossa estrutura de key/value:
 ```bash
      cli_type  |id |date    |hour
      ----------+---+--------+----
