@@ -66,13 +66,13 @@ _Gerando poucos bytes para cada registro, onde +100k de clients X 24 horas gerar
 4. Explorar o recurso de TTL expire para ter o expurgo de dados de forma automática, sem a necessidade de criar rotinas de expurgo de dados
 5. Utilizar o comando SCAN do Redis com o uso de CURSOR e MATCH para trabalhar com listas de forma paginada, sem a necessidade de desenvolver um algoritmo de paginação e realizar consultas de COUNT
 
-### Conclusão
+# Conclusão
 
 O foco desse projeto foi criar uma solução que possa atender a grande volumetria de clients fornecendo dados de Keep-Alive em tempo real de maneira simples e leve. No caso de dispositivos mobile / IoT, foi pensado em algo que consuma pouca banda de dados e pouca bateria, além de uma solução segura e que possa garantir a qualidade do serviço.
 
 A arquitetura escolhida foi a de microservices + Pattern Pub/Sub, além de banco de dados In-Memory, NoSQL e um protocolo de mensageria leve. Também foi pensando em uma arquitetura que seja escalável em uma solução de Cloud, onde todos os microservices podem ser conteinerizados e ter um processo de CI/CD simples, que não gerem indisponibilidade dos dispositivos, não gerem perda de dados durante o processo de deploy.
 
-### Planejamento/Pendências
+# Planejamento/Pendências
 
 Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar continuidade no MVP desse produto de **Realtime State Events**.
 
@@ -88,7 +88,7 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
   * Criar uma simulação com +100k de clients
   * Organizar as configurações de conexão do Redis e Mongo no Projetos, assim como variáveis de ENV
 
-### Principais desafios e coisas boas :)
+# Principais desafios e coisas boas :)
 
 * (-) Trabalhar part-time com um tempo bem limitado
 * (+) Aprender novas tecnologias como o MQTT e colocar em prática conceitos de Pub/Sub
