@@ -80,7 +80,7 @@ A arquitetura escolhida foi a de microservices + Pattern Pub/Sub, além de banco
 
 ## Planejamento/Pendências
 
-Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar continuidade no MVP desse produto de **Realtime State Events**.
+Alguns requisitos precisam ser continuados, tanto para melhoria quanto para dar continuidade ao MVP desse produto de **Realtime State Events**.
 
 * **V1**
   * **Client State Manager**
