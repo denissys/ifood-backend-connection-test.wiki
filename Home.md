@@ -38,6 +38,7 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
     "offlineTimeInMin" : NumberInt(10)
 }
 ```
+  * Com a métrica **percentOnlinePerHour** temos um indicador de qualidade do seller. Podemos listar/ordenar os melhores/piores sellers com simples queries, além de poder tirar a média do seu score por períodos de tempo.
 
 ## Componentes
 
