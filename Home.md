@@ -26,16 +26,16 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
 ```bash
 % Available Online (clientId: 14, date: 20180108 at 02:00) = 62%
 { 
-    "_id" : ObjectId("5a55983f146509892a6b68b7"), 
+    "_id" : ObjectId("5a55a5bf7a7794ce49738ae3"), 
     "type" : "hourly", 
-    "clientId" : "9944999", 
+    "clientId" : "23456", 
     "date" : ISODate("2018-01-10T02:00:00.000+0000"), 
-    "hour" : NumberInt(1), 
-    "maxHitsPerHour" : NumberInt(60), 
-    "clientHitsPerHour" : NumberInt(50), 
-    "percentOnlinePerHour" : 83.33, 
-    "onlineTimeInMin" : NumberInt(50), 
-    "offlineTimeInMin" : NumberInt(10)
+    "hour" : NumberInt(2), 
+    "maxHits" : NumberInt(60), 
+    "clientHits" : NumberInt(44), 
+    "percentOnlineTime" : 73.33, 
+    "onlineTimeInMin" : NumberInt(44), 
+    "offlineTimeInMin" : NumberInt(16)
 }
 ```
   * Com a métrica **percentOnlinePerHour** temos um indicador de qualidade do seller. Podemos listar/ordenar os melhores/piores sellers com simples queries, além de poder tirar a média do seu score por períodos de tempo.
