@@ -26,11 +26,16 @@ A solução de **realtime state events** tem como objetivo capturar a disponibil
 ```bash
 % Available Online (clientId: 14, date: 20180108 at 02:00) = 62%
 { 
-  'maxHitsPerHour': 60,
-  'clientHitsPerHour': '37',
-  'percentOnlinePerHour': 62,
-  'onlineTimeInMin': 37,
-  'offlineTimeInMin': 23
+    "_id" : ObjectId("5a55983f146509892a6b68b7"), 
+    "type" : "hourly", 
+    "clientId" : "9944999", 
+    "date" : ISODate("2018-01-10T02:00:00.000+0000"), 
+    "hour" : NumberInt(1), 
+    "maxHitsPerHour" : NumberInt(60), 
+    "clientHitsPerHour" : NumberInt(50), 
+    "percentOnlinePerHour" : 83.33, 
+    "onlineTimeInMin" : NumberInt(50), 
+    "offlineTimeInMin" : NumberInt(10)
 }
 ```
 
@@ -80,10 +85,12 @@ Alguns requisitos precisam ser continuados tanto para melhoria quanto para dar c
   * **Client State Manager**
     * _Gravar lista de timestamp de cada minuto do client utilizando REDIS HMSET_
   * **Client Metrics Manager**
-    * _Persistir métricas no Banco de Dados ou por uma API (V2)_
     * _Implementar o conceito de Pub/Sub Channel do Redis_
   * **Schedule API**
     * _Implementar regras de validação de negócio mais fortes_
+  * **Seller Metrics API**
+    * Expor serviço para consulta de métricas
+    * Expor serviço para listar melhores/piores sellers
   * Criar todos os scripts para a simulação (em andamento)
   * Criar uma simulação com +100k de clients
   * Organizar as configurações de conexão do Redis e Mongo no Projetos, assim como variáveis de ENV
